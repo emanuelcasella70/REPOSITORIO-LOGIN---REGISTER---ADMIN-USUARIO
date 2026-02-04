@@ -1,0 +1,38 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0px 0 0 0;
+    font-family:sans-serif;    
+}
+.main-{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    /* min-height: 100svh; */
+}
+
+.nav-container{
+    background-color: #283E4A;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* .div-container{
+  
+} */
+
+.error{
+    display: none;
+}
+
+.t{
+    color: red
+}
+.miboton{
+    cursor: pointer;
+}
